@@ -1,0 +1,20 @@
+# Atmel Studio / Microchip Studio
+.vs/
+Debug/
+Release/
+*.atsuo
+*.componentinfo.xml
+*.pdsprj.*.workspace
+Project Backups/
+*.bak
+*.tmp
+*.o
+*.d
+*.elf
+*.hex
+*.eep
+*.lss
+*.map
+*.srec
+Makefile
+makedep.mk

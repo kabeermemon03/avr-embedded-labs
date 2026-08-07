@@ -94,47 +94,6 @@ Additional experiments may be added as the course progresses.
 
 ---
 
-# 📂 Repository Structure
-
-```
-embedded-systems-labs/
-
-├── Lab-01/
-├── Lab-02/
-├── Lab-03/
-├── Lab-04/
-├── Lab-05/
-├── Lab-06/
-├── Lab-07/
-├── Lab-08/
-├── Lab-09/
-├── Lab-10/
-├── Lab-11/
-├── Lab-12/
-│
-├── documentation/
-├── simulations/
-└── README.md
-```
-
----
-
-# 🚀 Getting Started
-
-Clone the repository:
-
-```bash
-git clone https://github.com/kabeermemon03/introduction-to-embedded-systems-labs.git
-
-cd introduction-to-embedded-systems-labs
-```
-
-Open the desired laboratory project using your preferred IDE.
-
-Compile and upload the firmware to the target AVR microcontroller.
-
----
-
 # 📚 Skills Developed
 
 This course strengthened my understanding of:
